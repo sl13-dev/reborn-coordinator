@@ -1765,8 +1765,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-core"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "data-encoding",
  "getrandom 0.4.3",
@@ -1780,8 +1780,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-indexers"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "futures",
  "quick-xml",
@@ -1799,8 +1799,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-media"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "regex",
  "serde",
@@ -1808,8 +1808,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-nntp"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "futures",
  "jiff",
@@ -1826,8 +1826,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-nzb"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "quick-xml",
  "serde",
@@ -1836,8 +1836,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-obfuscate"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "crc32fast",
  "data-encoding",
@@ -1849,8 +1849,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-par2"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "bytes",
  "crc32fast",
@@ -1859,8 +1859,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-protocol"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "data-encoding",
  "serde",
@@ -1870,8 +1870,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-provider-alldebrid"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "async-trait",
  "reborn-core",
@@ -1887,8 +1887,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-providers"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "async-trait",
  "bytes",
@@ -1904,8 +1904,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-testkit"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "axum",
  "bytes",
@@ -1913,8 +1913,10 @@ dependencies = [
  "data-encoding",
  "futures",
  "rcgen",
+ "reborn-protocol",
  "reborn-yenc",
  "rustls",
+ "serde",
  "serde_json",
  "sha2",
  "tokio",
@@ -1925,8 +1927,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-transfer"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "async-trait",
  "bytes",
@@ -1952,8 +1954,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-updater"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "data-encoding",
  "flate2",
@@ -1977,8 +1979,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-worker"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "async-trait",
  "bytes",
@@ -2010,8 +2012,8 @@ dependencies = [
 
 [[package]]
 name = "reborn-yenc"
-version = "0.1.20"
-source = "git+https://github.com/sl13-dev/reborn?tag=v0.1.20#b0265a837cc409ba4228f12a31421d79abfbfa90"
+version = "0.1.21"
+source = "git+https://github.com/sl13-dev/reborn?rev=dd846cddb01e5f8f1c3fa0194c336b6083d3646d#dd846cddb01e5f8f1c3fa0194c336b6083d3646d"
 dependencies = [
  "crc32fast",
  "thiserror",
